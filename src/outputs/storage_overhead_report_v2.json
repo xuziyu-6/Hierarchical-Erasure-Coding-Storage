@@ -1,0 +1,9 @@
+{
+  "raw_bytes": 726526,
+  "stored_bytes_estimated": 933683.0,
+  "storage_overhead_ratio": 0.28513363596072266,
+  "storage_overhead_percent": 28.513363596072267,
+  "rs_raw_bytes": 726526.0,
+  "hot_cache_bytes": 25455.0,
+  "hot_cache_ratio_percent": 3.503659882784649
+}

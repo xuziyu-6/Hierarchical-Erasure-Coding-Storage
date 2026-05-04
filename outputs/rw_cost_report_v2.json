@@ -1,0 +1,16 @@
+{
+  "baseline_write_cost": 726526.0,
+  "baseline_read_cost": 726526.0,
+  "scheme_write_cost": 821736.1199999988,
+  "scheme_read_cost": 725321.9500000003,
+  "write_overhead_ratio": 0.1310484690155601,
+  "write_overhead_percent": 13.10484690155601,
+  "read_overhead_ratio": -0.0016572703523338426,
+  "read_overhead_percent": -0.16572703523338425,
+  "notes": {
+    "model": "logical cost model with RS durable layer + hot cache",
+    "parity_write_factor": 0.12,
+    "cache_write_factor": 1.0,
+    "hot_cache_read_factor": 0.85
+  }
+}

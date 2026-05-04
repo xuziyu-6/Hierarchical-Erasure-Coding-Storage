@@ -1,0 +1,3 @@
+/home/leo/agent-memory-ec/build/CMakeFiles/agent_memory_ec_sim.dir
+/home/leo/agent-memory-ec/build/CMakeFiles/edit_cache.dir
+/home/leo/agent-memory-ec/build/CMakeFiles/rebuild_cache.dir

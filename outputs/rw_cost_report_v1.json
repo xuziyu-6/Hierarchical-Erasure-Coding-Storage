@@ -1,0 +1,15 @@
+{
+  "baseline_write_cost": 726526.0,
+  "baseline_read_cost": 726526.0,
+  "scheme_write_cost": 850354.8500000004,
+  "scheme_read_cost": 726526.0,
+  "write_overhead_ratio": 0.17043966767878982,
+  "write_overhead_percent": 17.04396676787898,
+  "read_overhead_ratio": 0.0,
+  "read_overhead_percent": 0.0,
+  "notes": {
+    "model": "logical cost model before SimGrid timing",
+    "parity_write_factor": 0.15,
+    "replica_write_factor": 1.0
+  }
+}

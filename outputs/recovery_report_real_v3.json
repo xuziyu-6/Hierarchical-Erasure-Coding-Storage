@@ -1,0 +1,18 @@
+{
+  "mode": "real_byte_level_rs_decode",
+  "num_nodes": 12,
+  "failure_count": 2,
+  "num_cases": 66,
+  "all_cases_100_percent": true,
+  "worst_case": {
+    "failed_nodes": [
+      0,
+      1
+    ],
+    "total_real_chunks": 5882,
+    "recovered_chunks": 5882,
+    "lost_chunks_count": 0,
+    "recovery_rate": 100.0,
+    "lost_chunks_sample": []
+  }
+}
